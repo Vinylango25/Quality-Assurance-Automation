@@ -1,0 +1,26 @@
+{
+  "campaign": "ALPHA",
+  "survey_id": 1001,
+  "title": "Inbound Support Quality Scorecard",
+  "version": 1,
+  "categories": {
+    "PROCESS": [
+      {"id": "Q01", "text": "Agent greeted the customer professionally and stated their name"},
+      {"id": "Q02", "text": "Agent verified customer identity before accessing account"},
+      {"id": "Q03", "text": "Agent correctly identified the issue on first attempt"},
+      {"id": "Q04", "text": "Agent provided accurate and complete information"},
+      {"id": "Q05", "text": "Agent resolved the issue or escalated appropriately"}
+    ],
+    "SERVICE": [
+      {"id": "Q06", "text": "Agent used clear and professional language throughout"},
+      {"id": "Q07", "text": "Agent actively listened and did not interrupt the customer"},
+      {"id": "Q08", "text": "Agent demonstrated empathy where appropriate"},
+      {"id": "Q09", "text": "Agent set correct expectations for resolution timeline"},
+      {"id": "Q10", "text": "Agent closed the call professionally and confirmed resolution"}
+    ],
+    "COMPLIANCE": [
+      {"id": "Q11", "text": "Agent followed data protection and privacy guidelines"},
+      {"id": "Q12", "text": "Agent read all required compliance disclosures"}
+    ]
+  }
+}

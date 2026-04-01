@@ -1,0 +1,53 @@
+[
+  {
+    "Request ID": 10001,
+    "Request Title": "Cannot access account after password reset",
+    "Notes": "Customer called in unable to log in after resetting password. Agent verified identity and resent activation link. Issue resolved on first contact.",
+    "Department": "IT Support",
+    "Sub Department": "Access Management",
+    "Request Category": "Account Access",
+    "Request Subcategory": "Password Reset",
+    "Request Priority": "Medium",
+    "Request Site": "Head Office",
+    "Ticket Owners": "Alice Johnson",
+    "Request Status": "Resolved",
+    "Request Created Time": "2026-01-10 09:15:00",
+    "Request Resolved Time": "2026-01-10 09:32:00",
+    "FCR": "Yes",
+    "FLF": "Yes"
+  },
+  {
+    "Request ID": 10002,
+    "Request Title": "Billing discrepancy on monthly invoice",
+    "Notes": "Customer disputed a charge on their invoice. Agent reviewed account history and identified a duplicate charge. Escalated to billing team for credit.",
+    "Department": "Finance",
+    "Sub Department": "Billing",
+    "Request Category": "Billing",
+    "Request Subcategory": "Invoice Dispute",
+    "Request Priority": "High",
+    "Request Site": "Head Office",
+    "Ticket Owners": "Bob Martinez",
+    "Request Status": "Escalated",
+    "Request Created Time": "2026-01-10 10:05:00",
+    "Request Resolved Time": null,
+    "FCR": "No",
+    "FLF": "No"
+  },
+  {
+    "Request ID": 10003,
+    "Request Title": "Software installation request",
+    "Notes": "Customer requested installation of approved software. Agent confirmed approval status and scheduled remote session for installation.",
+    "Department": "IT Support",
+    "Sub Department": "Software",
+    "Request Category": "Software",
+    "Request Subcategory": "Installation",
+    "Request Priority": "Low",
+    "Request Site": "Branch Office",
+    "Ticket Owners": "Grace Kim",
+    "Request Status": "Resolved",
+    "Request Created Time": "2026-01-11 14:20:00",
+    "Request Resolved Time": "2026-01-11 15:00:00",
+    "FCR": "Yes",
+    "FLF": "Yes"
+  }
+]

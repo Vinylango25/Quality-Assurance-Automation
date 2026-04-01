@@ -1,0 +1,20 @@
+<div class="flex flex-col h-full bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700">
+  <div class="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
+    <span *ngIf="!isCollapsed" class="font-semibold text-gray-700 dark:text-gray-200 text-sm">Navigation</span>
+    <button mat-icon-button (click)="toggleSidebar()">
+      <mat-icon>{{ isCollapsed ? 'chevron_right' : 'chevron_left' }}</mat-icon>
+    </button>
+  </div>
+  <nav class="flex-1 p-2">
+    <a
+      *ngFor="let item of menuItems"
+      [routerLink]="item.route"
+      routerLinkActive="bg-indigo-900 text-white"
+      class="flex items-center gap-3 px-3 py-2 rounded-lg mb-1 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors cursor-pointer"
+      (click)="onMenuItemClick()"
+    >
+      <mat-icon class="text-xl">{{ item.icon }}</mat-icon>
+      <span *ngIf="!isCollapsed" class="text-sm font-medium">{{ item.label }}</span>
+    </a>
+  </nav>
+</div>

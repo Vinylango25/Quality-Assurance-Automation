@@ -1,0 +1,35 @@
+<div
+  *ngIf="showLayout"
+  class="h-screen grid grid-rows-[auto_1fr_auto] transition-all duration-300 bg-gray-50 dark:bg-gray-900"
+  [ngClass]="isCollapsed ? 'sm:grid-cols-[70px_1fr]' : 'sm:grid-cols-[280px_1fr]'"
+>
+  <header class="col-span-full bg-white dark:bg-gray-900 shadow-sm z-10 border-b dark:border-gray-700">
+    <app-header (mobileMenuToggle)="onMobileMenuToggle($event)"></app-header>
+  </header>
+
+  <aside class="hidden sm:block row-span-1 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700">
+    <app-sidebar (collapsedChange)="onSidebarToggle($event)"></app-sidebar>
+  </aside>
+
+  <div *ngIf="isMobileMenuOpen" class="fixed inset-0 bg-black bg-opacity-50 z-40 sm:hidden" (click)="closeMobileMenu()"></div>
+
+  <aside
+    class="fixed top-0 right-0 h-full bg-white dark:bg-gray-800 shadow-xl z-50 transform transition-transform duration-300 sm:hidden"
+    [ngClass]="isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'"
+    style="width: 280px"
+  >
+    <app-sidebar [isMobile]="true" (closeMenu)="closeMobileMenu()"></app-sidebar>
+  </aside>
+
+  <main class="p-4 sm:p-6 overflow-y-auto bg-gray-50 dark:bg-gray-900">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="col-span-full bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
+    <app-footer></app-footer>
+  </footer>
+</div>
+
+<div *ngIf="!showLayout" class="h-screen bg-white dark:bg-gray-900">
+  <router-outlet></router-outlet>
+</div>

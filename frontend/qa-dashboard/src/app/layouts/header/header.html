@@ -1,0 +1,16 @@
+<mat-toolbar class="flex items-center justify-between px-4 bg-white dark:bg-gray-900">
+  <div class="flex items-center gap-3">
+    <button mat-icon-button class="sm:hidden" (click)="toggleMobileMenu()">
+      <mat-icon>menu</mat-icon>
+    </button>
+    <span class="text-lg font-semibold text-gray-800 dark:text-white">Quality Assurance Project</span>
+  </div>
+  <div class="flex items-center gap-2">
+    <button mat-icon-button (click)="toggleTheme()" title="Toggle theme">
+      <mat-icon>{{ isDarkMode ? 'light_mode' : 'dark_mode' }}</mat-icon>
+    </button>
+    <button mat-icon-button (click)="onSignOut()" title="Sign out">
+      <mat-icon>logout</mat-icon>
+    </button>
+  </div>
+</mat-toolbar>

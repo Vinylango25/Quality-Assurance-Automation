@@ -1,0 +1,30 @@
+{
+  "campaign": "BETA",
+  "survey_id": 1002,
+  "title": "Claims Processing Quality Scorecard",
+  "version": 1,
+  "categories": {
+    "CALL_INTRODUCTION": [
+      {"id": "Q01", "text": "Agent greeted caller and confirmed claims department"},
+      {"id": "Q02", "text": "Agent confirmed claim reference number or policy number"}
+    ],
+    "CLAIMS_HANDLING": [
+      {"id": "Q03", "text": "Agent correctly captured all claim details"},
+      {"id": "Q04", "text": "Agent explained the claims process clearly"},
+      {"id": "Q05", "text": "Agent set accurate timeline expectations"},
+      {"id": "Q06", "text": "Agent escalated appropriately when required"}
+    ],
+    "EMPATHY": [
+      {"id": "Q07", "text": "Agent demonstrated empathy throughout the call"},
+      {"id": "Q08", "text": "Agent acknowledged customer frustration appropriately"}
+    ],
+    "COMPLIANCE": [
+      {"id": "Q09", "text": "Agent followed claims compliance checklist"},
+      {"id": "Q10", "text": "Agent documented the interaction correctly"}
+    ],
+    "CLOSING": [
+      {"id": "Q11", "text": "Agent confirmed next steps with the customer"},
+      {"id": "Q12", "text": "Agent closed the call professionally"}
+    ]
+  }
+}

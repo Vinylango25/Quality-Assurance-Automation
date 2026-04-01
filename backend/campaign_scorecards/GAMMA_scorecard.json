@@ -1,0 +1,30 @@
+{
+  "campaign": "GAMMA",
+  "survey_id": 1003,
+  "title": "Retention & Renewals Quality Scorecard",
+  "version": 1,
+  "categories": {
+    "OPENING": [
+      {"id": "Q01", "text": "Agent introduced the retention offer clearly"},
+      {"id": "Q02", "text": "Agent verified account details before proceeding"}
+    ],
+    "RETENTION": [
+      {"id": "Q03", "text": "Agent identified the reason for cancellation"},
+      {"id": "Q04", "text": "Agent presented relevant retention offers"},
+      {"id": "Q05", "text": "Agent handled objections effectively"},
+      {"id": "Q06", "text": "Agent demonstrated product value to the customer"}
+    ],
+    "COMMUNICATION": [
+      {"id": "Q07", "text": "Agent used positive language throughout the call"},
+      {"id": "Q08", "text": "Agent maintained a professional tone at all times"}
+    ],
+    "COMPLIANCE": [
+      {"id": "Q09", "text": "Agent followed the retention compliance script"},
+      {"id": "Q10", "text": "Agent documented the outcome correctly"}
+    ],
+    "CLOSING": [
+      {"id": "Q11", "text": "Agent confirmed the customer's decision"},
+      {"id": "Q12", "text": "Agent closed the call professionally"}
+    ]
+  }
+}

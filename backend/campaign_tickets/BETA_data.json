@@ -1,0 +1,40 @@
+[
+  {
+    "call_id": "BETA-20260110-001",
+    "agent_id": "EMP003",
+    "agent_name": "Carol White",
+    "call_datetime": "2026-01-10 08:30:00",
+    "Disposition": "Claim Logged",
+    "transcript": [
+      {"speaker": "Agent", "text": "Good morning, claims department, Carol speaking. How can I help you today?", "start_time": 0.0, "end_time": 4.5},
+      {"speaker": "Caller", "text": "Hi, I need to file a claim for my damaged device.", "start_time": 5.0, "end_time": 8.2},
+      {"speaker": "Agent", "text": "Of course. Can I get your policy number or claim reference?", "start_time": 8.5, "end_time": 11.0},
+      {"speaker": "Caller", "text": "Yes, it is CLM-2026-4421.", "start_time": 11.5, "end_time": 13.5},
+      {"speaker": "Agent", "text": "Thank you. I can see your policy. The damage occurred on what date?", "start_time": 14.0, "end_time": 17.5},
+      {"speaker": "Caller", "text": "Last Monday, the 6th.", "start_time": 18.0, "end_time": 19.5},
+      {"speaker": "Agent", "text": "Got it. I have logged the claim. You will receive a confirmation email within 24 hours and an assessor will contact you within 3 business days.", "start_time": 20.0, "end_time": 27.0},
+      {"speaker": "Caller", "text": "Perfect, thank you so much.", "start_time": 27.5, "end_time": 29.0},
+      {"speaker": "Agent", "text": "Is there anything else I can help you with today?", "start_time": 29.5, "end_time": 31.5},
+      {"speaker": "Caller", "text": "No, that covers it.", "start_time": 32.0, "end_time": 33.5},
+      {"speaker": "Agent", "text": "Thank you for calling. Have a wonderful day!", "start_time": 34.0, "end_time": 36.0}
+    ]
+  },
+  {
+    "call_id": "BETA-20260110-002",
+    "agent_id": "EMP004",
+    "agent_name": "David Lee",
+    "call_datetime": "2026-01-10 09:15:00",
+    "Disposition": "Claim Escalated",
+    "transcript": [
+      {"speaker": "Agent", "text": "Claims department, David speaking. How may I assist you?", "start_time": 0.0, "end_time": 3.5},
+      {"speaker": "Caller", "text": "I filed a claim two weeks ago and have not heard anything.", "start_time": 4.0, "end_time": 7.5},
+      {"speaker": "Agent", "text": "I apologise for the delay. Let me pull up your claim. Can I get your reference number?", "start_time": 8.0, "end_time": 12.0},
+      {"speaker": "Caller", "text": "CLM-2025-9987.", "start_time": 12.5, "end_time": 14.0},
+      {"speaker": "Agent", "text": "I can see your claim is currently under review. I will escalate this to our senior team for priority handling.", "start_time": 14.5, "end_time": 20.0},
+      {"speaker": "Caller", "text": "Thank you, I appreciate that.", "start_time": 20.5, "end_time": 22.0},
+      {"speaker": "Agent", "text": "You will receive an update within 48 hours. Is there anything else?", "start_time": 22.5, "end_time": 25.5},
+      {"speaker": "Caller", "text": "No, that is all.", "start_time": 26.0, "end_time": 27.0},
+      {"speaker": "Agent", "text": "Thank you for your patience. Goodbye.", "start_time": 27.5, "end_time": 29.5}
+    ]
+  }
+]
